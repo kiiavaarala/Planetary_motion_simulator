@@ -17,7 +17,7 @@ program planetary_motion_simulator
   timestep = t/steps !Lenght of timestep (in yrs)
 
   !input data read and save 
-  open(unit=10, file='inputdata.txt', status='old', action='read')
+  open(unit=10, file='inputdata_solarsystem.txt', status='old', action='read')
 
   read(10,*) N
   read(10,*) m
@@ -67,7 +67,7 @@ program planetary_motion_simulator
   result =  velocity_verlet(pos, vel, mass, N, steps, timestep)
 
   !We need to save the results for relocation to Python to get plots
-  open(unit=20, file='outputdata.txt', status='replace', action='write')
+  open(unit=20, file='outputdata_solarsystem.txt', status='replace', action='write')
 
   do i=1,N
      do j=1,steps,k
