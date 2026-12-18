@@ -11,11 +11,11 @@ import numpy as np
 from matplotlib.animation import FuncAnimation
 
 ##Constants
-N=9
+N=3
 steps=1200
 
 #Let's open the data
-data = np.loadtxt("outputdata_solarsystem.txt")
+data = np.loadtxt("outputdata_sej.txt")
 
 #Save data
 x = data[:, 0].reshape(N, steps)
@@ -28,21 +28,9 @@ for i in range(N):
     if i == 0:
         name = "Sun"
     if i == 1:
-        name = "Mercury"
-    if i == 2:
-        name = "Venus"
-    if i == 3:
         name = "Earth"
-    if i == 4:
-        name ="Mars"
-    if i == 5:
+    if i == 2:
         name = "Jupiter"
-    if i == 6:
-        name = "Saturn"
-    if i == 7:
-        name = "Uranus"
-    if i == 8:
-        name = "Neptune"
     plt.plot(x[i,:], y[i,:], "-", label=name)
     
     
@@ -70,21 +58,9 @@ for i in range(N):
         if i == 0:
             name = "Sun"
         if i == 1:
-            name = "Mercury"
-        if i == 2:
-            name = "Venus"
-        if i == 3:
             name = "Earth"
-        if i == 4:
-            name ="Mars"
-        if i == 5:
+        if i == 2:
             name = "Jupiter"
-        if i == 6:
-            name = "Saturn"
-        if i == 7:
-            name = "Uranus"
-        if i == 8:
-            name = "Neptune"
         point, = ax.plot([], [], 'o', label=name)
         points.append(point)
 
