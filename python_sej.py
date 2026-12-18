@@ -45,8 +45,8 @@ plt.show()
 fig, ax = plt.subplots(figsize=(8, 8))
 
 #Limits 
-ax.set_xlim(-31, 31)
-ax.set_ylim(-31, 31)
+ax.set_xlim(-6, 6)
+ax.set_ylim(-6, 6)
 ax.set_aspect("equal")
 ax.grid()
 
