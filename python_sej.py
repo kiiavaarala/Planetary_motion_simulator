@@ -85,4 +85,4 @@ ani = FuncAnimation(
 plt.show()
 
 #Save
-ani.save("animation_sunandjupiter.gif", fps=1000)
+ani.save("animation_sej.gif", fps=1000)
